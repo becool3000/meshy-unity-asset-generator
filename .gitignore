@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+coverage
+.codex
+.env
+.env.local
+.env.*.local
+!.env.example
+tsconfig.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+.idea
+.vscode
